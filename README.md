@@ -41,7 +41,7 @@ Minha jornada começou durante o ensino médio com o curso de manutenção eletr
 ##
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake.svg" />
-  <img alt="Cobrinha percorrendo o calendário de contribuições de Jorge Fernando" src="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake-dark.svg?v=3" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake.svg?v=3" />
+  <img alt="Cobrinha percorrendo o calendário de contribuições de Jorge Fernando" src="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake.svg?v=3" />
 </picture>
