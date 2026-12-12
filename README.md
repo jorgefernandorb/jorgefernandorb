@@ -15,33 +15,33 @@ Minha jornada começou durante o ensino médio com o curso de manutenção eletr
 ##
 <div align="center">
   <a href="https://github.com/jorgefernandorb">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=jorgefernandorb&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jorgefernandorb&layout=compact&langs_count=7&theme=merko"/>
+    <img height="180" alt="Estatísticas do GitHub de Jorge Fernando" src="https://github-stats-extended.vercel.app/api?username=jorgefernandorb&amp;show_icons=true&amp;theme=merko&amp;include_all_commits=true&amp;count_private=true" />
+    <img height="180" alt="Linguagens mais utilizadas por Jorge Fernando" src="https://github-stats-extended.vercel.app/api/top-langs/?username=jorgefernandorb&amp;layout=compact&amp;langs_count=7&amp;theme=merko" />
+  </a>
 </div>
 
 ##
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40"
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
-  <img align="center" alt="Rafa-React" height="30" width="40" 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" />
- <img align="center" alt="Rafa-React" height="30" width="40" 
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
- <img align="center" alt="Rafa-React" height="30" width="40"  
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" />
- <img align="center" alt="Rafa-React" height="30" width="40"
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original-wordmark.svg" />
- <img align="center" alt="Rafa-React" height="30" width="40"
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />                  
+<div>
+  <img align="center" alt="C" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+  <img align="center" alt="Java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original-wordmark.svg" />
+  <img align="center" alt="JavaScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+  <img align="center" alt="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original-wordmark.svg" />
+  <img align="center" alt="Ruby" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original-wordmark.svg" />
+  <img align="center" alt="MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />
 </div>
 
 ##
 
-<div> 
-  <a href = "mailto:jorgefernandorb@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/jorge-fernando-ramos-bezerra-852230144/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
- 
-  ![Snake animation](https://github.com/jorgefernandorb/jorgefernandorb/blob/output/github-contribution-grid-snake.svg)
- 
+<div>
+  <a href="mailto:jorgefernandorb@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/jorge-fernando-ramos-bezerra-852230144/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" /></a>
 </div>
+
+##
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake.svg" />
+  <img alt="Cobrinha percorrendo o calendário de contribuições de Jorge Fernando" src="https://raw.githubusercontent.com/jorgefernandorb/jorgefernandorb/output/github-contribution-grid-snake.svg" />
+</picture>
